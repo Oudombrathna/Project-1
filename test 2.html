@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        margin: 0;
+        padding: 0;
+        background-color: gray;
+    }
+    .KAS {
+           font-size: 3.5rem;
+           font-weight: 800;
+           text-align: center;
+           background: linear-gradient(45deg, #ff9f43, #ff5252);
+           background-clip: text;
+           -webkit-text-fill-color: transparent;
+           text-shadow: 0 10px 30px rgba(255, 159, 67, 0.3);
+           position: relative;
+       }
+
+       .main-card {
+           display: flex;
+           width: 100%;
+           max-width: 880px;
+           height: 520px;
+           background: rgba(0, 0, 0, 0.07);
+           backdrop-filter: blur(25px);
+           border-radius: 32px;
+           border: 1px solid rgba(255, 255, 255, 0.15);
+           box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+           overflow: hidden;
+           position: relative;
+       }
+
+       .from-side {
+           flex: 1.1;
+           padding: 50px 60px;
+           display: flex;
+           flex-direction: column;
+           justify-content: center;
+       }
+
+       .from-side h2 {
+           font-size: 2.2rem;
+           margin-bottom: 30px;
+           font-weight: 700;
+           color: #000000;
+       }
+
+       .input-field {
+           position: relative;
+           margin-bottom: 25px;
+       }
+
+       .input-field label {
+           display: block;
+           font-size: 0.75rem;
+           color: rgba(255, 255, 255, 0.6);
+           font-weight: 600;
+           margin-bottom: 6px;
+           text-transform: uppercase;
+           letter-spacing: 1px;
+       }
+
+       .input-field input {
+           width: 100%;
+           background: transparent;
+           border: none;
+           border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+           outline: none;
+           padding: 8px 35px 8px 0;
+           color: #000000;
+           font-size: 1rem;
+           transition: all 0.3s;
+       }
+
+       .input-field input:focus {
+           border-bottom-color: #ff9f43;
+       }
+
+       .input-field i {
+           position: absolute;
+           right: 5px;
+           bottom: 12px;
+           color: rgba(255, 255, 255, 0.5);
+           font-size: 0.95rem;
+       }
+
+       .input-field input:focus~i {
+           color: #ff9f43;
+       }
+
+       .signup-btn {
+           width: 100%;
+           padding: 15px;
+           border-radius: 30px;
+           border: none;
+           background: linear-gradient(45deg, #ff9f43, #ff5252);
+           color: rgb(165, 0, 0);
+           font-size: 1.05rem;
+           font-weight: 700;
+           cursor: pointer;
+           margin-top: 15px;
+           box-shadow: 0 10px 25px rgba(255, 82, 82, 0.3);
+           transition: all 0.3s ease;
+       }
+
+       .signup-btn:hover {
+           transform: translateY(-2px);
+           box-shadow: 0 15px 30px rgba(255, 82, 82, 0.5);
+       }
+
+       .footer-text {
+           text-align: center;
+           margin-top: 25px;
+           font-size: 0.85rem;
+           color: rgba(255, 255, 255, 0.5);
+       }
+
+       .footer-text span {
+           color: #ff9f43;
+           font-weight: 600;
+       }
+
+       .image-side {
+           flex: 0.9;
+           padding: 25px;
+           display: flex;
+           align-items: center;
+           justify-content: center;
+           background: rgba(255, 255, 255, 0.02);
+       }
+</style>
+<body>
+    <center>
+     <h1 class="KAS">CHEA OUDOMBRATHNA</h1>
+        <div class="main-card">
+            <div class="from-side">
+                <h2>Sign in</h2>
+                <div class="input-field">
+                    <label>Name</label>
+                    <input type="text">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="input-field">
+                    <label>Email Address</label>
+                    <input type="email">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <div class="input-field">
+                    <label>Password</label>
+                    <input type="password">
+                    <i class="fas fa-lock"></i>
+                </div>
+                <button class="signup-btn">Login Account</button>
+                <p class="footer-text">Already have an account? <span>Sign In</span></p>
+            </div>
+            <div class="image-side">
+                <div class="image-container">
+                    <img src="DS.png" alt="">
+                </div>
+            </div>
+        </div>
+    </center>
+</body>
+</html>
